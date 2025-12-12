@@ -20,3 +20,9 @@ build/
 
 # Other
 *.log
+# Ignore ML model files
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
